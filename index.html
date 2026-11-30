@@ -24,7 +24,8 @@
  "hasPart":[{"@type":"SoftwareApplication","name":"Line Sizing Manager","url":"https://anasneymarswb2-debug.github.io/Line-Size-Manger/app/","applicationCategory":"EngineeringApplication","isAccessibleForFree":true},
   {"@type":"SoftwareApplication","name":"Pump Sizing","url":"https://anasneymarswb2-debug.github.io/Line-Size-Manger/app/#pump","applicationCategory":"EngineeringApplication","isAccessibleForFree":true},
   {"@type":"SoftwareApplication","name":"Control Valve Sizing Manager","url":"https://anasneymarswb2-debug.github.io/Line-Size-Manger/valve/","applicationCategory":"EngineeringApplication","isAccessibleForFree":false},
-  {"@type":"SoftwareApplication","name":"Process Flowsheet","url":"https://anasneymarswb2-debug.github.io/Line-Size-Manger/flowsheet/","applicationCategory":"EngineeringApplication","isAccessibleForFree":false}]}
+  {"@type":"SoftwareApplication","name":"Process Flowsheet","url":"https://anasneymarswb2-debug.github.io/Line-Size-Manger/flowsheet/","applicationCategory":"EngineeringApplication","isAccessibleForFree":false},
+  {"@type":"SoftwareApplication","name":"Heat Exchanger Sizing Manager","url":"https://anasneymarswb2-debug.github.io/Line-Size-Manger/hx/","applicationCategory":"EngineeringApplication","isAccessibleForFree":false}]}
 </script>
 <style>
 /* Layout idea: an engineering datasheet turned landing page. Navy masthead like the tool, a single strong claim, then evidence (modules, validation, standards) in ruled sections. */
@@ -315,6 +316,9 @@ svg.flow{opacity:.45}
     <a class="tool mem" href="flowsheet/"><span class="badge">Members</span><svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="14" height="22" rx="7"/><circle cx="28" cy="40" r="7"/><rect x="40" y="30" width="12" height="18" rx="2"/><path d="M11 30v10h10M35 40h5M28 33V19h14v11"/><path d="M39 16l3 3-3 3"/></svg><h3>Process Flowsheet</h3>
       <p>Draw a hydraulic network of tanks, pumps, pipes and control valves and solve it, or build a steam and water heat and material balance.</p>
       <span class="std">EPANET-validated solver · IAPWS-IF97</span><span class="go">Sign in →</span></a>
+    <a class="tool mem" href="hx/"><span class="badge">Members · new</span><svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="20" width="36" height="16" rx="2"/><path d="M6 16v24M10 24h36M10 28h36M10 32h36"/><path d="M18 20v-8M38 36v8"/><path d="M46 22c5 0 5 12 0 12"/></svg><h3>Heat Exchanger Sizing</h3>
+      <p>Shell-and-tube rating and design: TEMA E, F, J and X shells, Bell–Delaware shell side, tube count from the layout, design search for the smallest exchanger, TEMA specification sheet in Excel and PDF with setting plan and tubesheet drawings.</p>
+      <span class="std">TEMA · Bell–Delaware · Gnielinski · HTRI benchmark</span><span class="go">Sign in →</span></a>
   </div>
   <div class="more"><a href="line-sizing/">More about Line Sizing Manager</a><a href="members/">What members get</a><a href="guides/">Engineering guides</a><a href="validation/">Full validation report</a></div>
 </div></section>
@@ -346,7 +350,7 @@ svg.flow{opacity:.45}
     <p>© 2026 Muhammad Anas · ProcessDesk. All rights reserved. The free tools are provided for learning and preliminary engineering. Results are indicative and must be verified by a qualified engineer; no liability is accepted for their use. Copying, redistribution, reverse engineering or commercial reuse of the software or its validation data is not permitted without written permission.</p>
     <h3 id="privacy">Privacy</h3>
     <p>This site uses no cookies, no analytics and no tracking. Everything you type stays on your device.</p>
-    <p class="fver">Version 2026.11.26.2 · <a href="https://www.linkedin.com/in/muhammad-anas-a630a1227" target="_blank" rel="noopener noreferrer">Feedback or report an issue</a><br>How to cite: Anas, M. (2026). ProcessDesk engineering tools, version 2026.11.26.2. https://anasneymarswb2-debug.github.io/Line-Size-Manger/</p>
+    <p class="fver">Version 2026.11.30 · <a href="https://www.linkedin.com/in/muhammad-anas-a630a1227" target="_blank" rel="noopener noreferrer">Feedback or report an issue</a><br>How to cite: Anas, M. (2026). ProcessDesk engineering tools, version 2026.11.30. https://anasneymarswb2-debug.github.io/Line-Size-Manger/</p>
   </div>
   <div>
     <h3>Free tools</h3>
@@ -354,7 +358,7 @@ svg.flow{opacity:.45}
   </div>
   <div class="fmem">
     <h3>Members area</h3>
-    <p><a href="psv/">PSV Sizing</a><br><a href="valve/">Control Valve Sizing</a><br><a href="flowsheet/">Process Flowsheet</a><br><a href="members/">What members get</a></p>
+    <p><a href="psv/">PSV Sizing</a><br><a href="valve/">Control Valve Sizing</a><br><a href="flowsheet/">Process Flowsheet</a><br><a href="hx/">Heat Exchanger Sizing</a><br><a href="members/">What members get</a></p>
   </div>
 </div></footer>
 <script>
