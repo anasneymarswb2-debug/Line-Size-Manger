@@ -1,0 +1,8 @@
+/* Heat exchanger tool. Overpass (Red Hat, SIL OFL 1.1), drawn after Highway Gothic, the US road-sign lettering: open shapes that stay
+   readable at small sizes, plain zero. Osifont (ISO 3098 CAD lettering, LGPL-3 with font exception, github.com/hikikomori82/osifont)
+   for drawings and sheet titles, as on fabrication drawings. Both self-hosted. */
+@font-face{font-family:"Overpass";font-style:normal;font-weight:400;font-display:swap;src:url(overpass-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Overpass";font-style:italic;font-weight:400;font-display:swap;src:url(overpass-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Overpass";font-style:normal;font-weight:600;font-display:swap;src:url(overpass-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Overpass";font-style:normal;font-weight:700;font-display:swap;src:url(overpass-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Osifont";font-style:normal;font-weight:400;font-display:swap;src:url(osifont-lgpl3fe.woff2) format("woff2")}
